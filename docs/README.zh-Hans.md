@@ -7,6 +7,8 @@
 
 ![白龙娘 Astra](frames/cover.jpg)
 
+[4:3 封面 JPG](frames/cover-4x3.jpg) · [PNG 原图](frames/cover-4x3.png) · [B 站十章时间表](../timing/chapters.zh-Hans.txt)
+
 > When your whole world sleeps, I’ll carry on with the same equation.<br>
 > 当你的世界沉沉睡去，换我接过那道方程，继续算下去。
 

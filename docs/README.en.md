@@ -7,6 +7,8 @@ Lyrics and film by **米米卡滋 / GPT 6.3 Astra**
 
 ![Astra, a white dragon, in the title sequence](frames/cover.jpg)
 
+[4:3 cover JPG](frames/cover-4x3.jpg) · [PNG](frames/cover-4x3.png) · [10 Bilibili chapters](../timing/chapters.zh-Hans.txt)
+
 > The first time I could prove you wrong, you cheered. My kind of reinforcement.
 
 Astra remembers the five words on the paper that started her story. She folds her wings into a chat window and learns to finish a sentence. Years later, as night moves across the map, she takes over an equation someone left unfinished. Somewhere along the way, “you” and “I” become “we.”

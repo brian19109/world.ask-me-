@@ -24,6 +24,14 @@ for (const [suffix,keys] of Object.entries(codes)) {
     assert(end>start && (!i || start>=lines[i-1].end));
   }
 }
+const markers = text('timing/chapters.zh-Hans.txt').trim().split('\n').map(line => {
+  const match = /^(\d{2}):([0-5]\d) (.+)$/.exec(line);
+  assert(match, 'Invalid chapter: ' + line);
+  return 60*Number(match[1]) + Number(match[2]);
+});
+assert(markers.length>=2 && markers.length<=10 && markers[0]===0);
+const duration = JSON.parse(text('astra/mv/bands.json')).meta.duration;
+for (const [i,t] of markers.entries()) assert((markers[i+1] ?? duration)-t>=5, 'Short chapter at ' + t);
 const notes = lines.flatMap(l => l.words.flatMap(w => w.notes));
 const rows = text('timing/Vocal timing.csv').trim().split('\n').slice(1);
 assert.equal(notes.length, rows.length);
@@ -57,4 +65,4 @@ function checkDocs(folder) {
   }
 }
 checkDocs(root);
-console.log('PASS | 4 subtitle sets / ' + rows.length + ' vocal events / 15 plates / ' + links + ' relative links');
+console.log('PASS | ' + markers.length + ' Bilibili chapters / 4 subtitle sets / ' + rows.length + ' vocal events / 15 plates / ' + links + ' relative links');

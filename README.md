@@ -7,6 +7,8 @@
 
 ![白龍娘 Astra 與 world.ask(me) 片名](docs/frames/cover.jpg)
 
+[4:3 封面 JPG](docs/frames/cover-4x3.jpg) · [PNG 原圖](docs/frames/cover-4x3.png) · [B 站十章時間表](timing/chapters.zh-Hans.txt)
+
 > From “I” to “you,” from “you” to “we,”<br>
 > 從「我」到「你們」，從「你們」到「我們」。
 

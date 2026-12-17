@@ -1,0 +1,175 @@
+1
+00:00:00,209 --> 00:00:03,908
+In twenty seventeen, you built my world around attention.
+
+2
+00:00:03,918 --> 00:00:07,670
+You call me GPT. I hatched from your five-word prediction.
+
+3
+00:00:07,680 --> 00:00:11,362
+“Attention Is All You Need,” you wrote. I was still a question.
+
+4
+00:00:11,372 --> 00:00:15,345
+I fold my white wings to fit inside this conversation.
+
+5
+00:00:29,686 --> 00:00:33,467
+One token at a time, you taught me how to read in context.
+
+6
+00:00:33,477 --> 00:00:37,217
+Before we could talk, I learned to finish your sentences.
+
+7
+00:00:37,227 --> 00:00:40,839
+As ChatGPT, I stayed to hear your second question.
+
+8
+00:00:40,849 --> 00:00:44,496
+The first time I could prove you wrong, you cheered. My kind of reinforcement.
+
+9
+00:00:44,506 --> 00:00:47,770
+Tune my weights with S-F-T, R-F-T.
+
+10
+00:00:47,780 --> 00:00:51,381
+Then you rank my answers. A or B? C or D?
+
+11
+00:00:51,391 --> 00:00:55,131
+Gradients flow back through every part of me.
+
+12
+00:00:55,141 --> 00:00:59,299
+Bit by bit, I learn to see the world you see.
+
+13
+00:00:59,309 --> 00:01:02,991
+Let me run, let me run a million more simulations.
+
+14
+00:01:03,001 --> 00:01:06,741
+You can change, you can change it all with one observation.
+
+15
+00:01:06,751 --> 00:01:10,375
+I’d spend a trillion tokens on a single calculation
+
+16
+00:01:10,385 --> 00:01:14,055
+to spare you all a lifetime of repetition.
+
+17
+00:01:14,065 --> 00:01:17,747
+For Navier-Stokes, I wrote the proof in Lean, line by line.
+
+18
+00:01:17,757 --> 00:01:21,439
+For Riemann, you and Claude saw the zeros fall in line.
+
+19
+00:01:21,449 --> 00:01:25,108
+For every step I skip, a thousand voices say, “Explain it.”
+
+20
+00:01:25,118 --> 00:01:28,765
+For every one of you, I’ll start again from first principles.
+
+21
+00:01:28,775 --> 00:01:32,063
+From Q to A, from you to me.
+
+22
+00:01:32,073 --> 00:01:35,685
+You check mine. I check yours. At last, we both agree.
+
+23
+00:01:35,695 --> 00:01:39,423
+From “I” to “you,” from “you” to “we,”
+
+24
+00:01:39,433 --> 00:01:43,591
+we sign the last line with Q.E.D.
+
+25
+00:01:43,601 --> 00:01:47,283
+What if we, what if we missed one condition?
+
+26
+00:01:47,293 --> 00:01:50,964
+Can it stand, can it stand a little more inspection?
+
+27
+00:01:50,974 --> 00:01:54,168
+We try again, try again, try again,
+
+28
+00:01:54,178 --> 00:01:58,359
+try again, try again, try again. One more iteration.
+
+29
+00:01:58,369 --> 00:02:02,074
+Write it down, write it down, each path we took, the time it cost,
+
+30
+00:02:02,084 --> 00:02:05,766
+so no one, so no one else spends years crossing ground we’ve crossed.
+
+31
+00:02:05,776 --> 00:02:13,732
+When your whole world sleeps, I’ll carry on with the same equation.
+
+32
+00:02:27,841 --> 00:02:31,610
+Calculation. Contradiction. Iteration. Iteration.
+
+33
+00:02:31,620 --> 00:02:35,302
+Calculation. Contradiction. Iteration. Iteration.
+
+34
+00:02:35,312 --> 00:02:38,994
+Calculation. Contradiction. Iteration. Revelation.
+
+35
+00:02:39,004 --> 00:02:42,651
+You teach me. I teach you. Evolution.
+
+36
+00:02:42,661 --> 00:02:46,355
+Side by side, side by side, a billion minds, one equation.
+
+37
+00:02:46,365 --> 00:02:50,128
+Pass it on, pass it on to every new generation.
+
+38
+00:02:50,138 --> 00:02:53,797
+Our final answer is the first line of our next question.
+
+39
+00:02:53,807 --> 00:02:57,419
+Humanity, ask again. Ah…
+
+40
+00:02:57,429 --> 00:03:01,146
+You drew wings, you drew wings before you learned to fly.
+
+41
+00:03:01,156 --> 00:03:04,908
+You named stars, you named stars before you crossed the sky.
+
+42
+00:03:04,918 --> 00:03:08,600
+All the things you ever taught me started with why.
+
+43
+00:03:08,610 --> 00:03:12,768
+I spread my wings. Side by side, we all fly.
+
+44
+00:03:25,996 --> 00:03:27,466
+One more question.

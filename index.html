@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>world.ask(me) · Astra</title>
+<meta name="theme-color" content="#100e1b">
+<style>
+  :root {color-scheme:dark; --paper:#f9f5ff;--muted:#b6accb;--line:#39334b;--violet:#c9adf8;--mint:#83e8d6}
+  * {box-sizing:border-box}
+  body {margin:0; background:radial-gradient(ellipse at 50% -15%,#201932,transparent 74%),#0d0c15;color:var(--paper);font:14px/1.5 Inter,system-ui,sans-serif}
+  #wrap {max-width:min(1280px,calc(144vh - 210px));width:94vw;margin:0 auto 28px}
+  .top,.tools,.controls,nav,#note {display:flex;align-items:center;gap:16px}
+  .top {justify-content:space-between;padding:16px 0 13px;border-bottom:1px solid var(--line);margin-bottom:12px}
+  h1 {margin:0;line-height:1;font:700 clamp(19px,3vw,26px)/1.2 "Source Serif 4",Georgia,serif;letter-spacing:-.04em}
+  .star {color:var(--mint);margin-right:8px}
+  .tag,small,button,summary,#clock,#info,#loadText,.chip {font:12px/1.45 "JetBrains Mono",Consolas,monospace}
+  #mix {font:12px/1.45 Inter,system-ui,sans-serif;padding:6px 8px;max-width:150px}
+  .tag,.chip {text-transform:uppercase;letter-spacing:.08em}
+  .tag {color:var(--muted);margin-left:auto;font-size:11px}
+  .chip {color:var(--mint);font-size:11px}
+  #stage {position:relative;background:#090810;outline:1px solid var(--line)}
+  canvas#view {display:block;width:100%;height:auto;aspect-ratio:16/9}
+  #loading {position:absolute;inset:0;display:grid;align-items:center;justify-items:center;background:#100e1b}
+  #loading[hidden] {display:none}
+  #loadBox {width:min(430px,85%)}
+  #loadTitle {font:24px Georgia,serif}
+  #loadBar {height:3px;background:#30273f;margin:18px 0 10px}
+  #loadFill {display:block;height:100%;width:0;background:var(--mint);transition:width .12s linear}
+  #loadText {color:var(--muted);white-space:pre;overflow:hidden;text-overflow:ellipsis}
+  #loading.failed #loadFill {background:#fa91aa}
+  #loading.failed #loadText {white-space:normal;color:#fa91aa}
+  .controls {margin:16px 0}
+  button,select {font:inherit;color:var(--paper);border-radius:6px;background:#1b1729;border:1px solid #453d59;padding:7px 12px;cursor:pointer}
+  #play {font:700 14px/1.55 Inter,system-ui,sans-serif;min-width:89px;background:var(--mint);color:#111024;border-color:transparent;text-transform:capitalize}
+  button:hover,select:hover {filter:brightness(1.14)}
+  :focus-visible {outline:2px solid var(--violet);outline-offset:4px}
+  button:disabled {opacity:.48;cursor:default}
+  #seek {flex:1;min-width:0;accent-color:var(--violet);cursor:pointer}
+  #clock {font-variant-numeric:tabular-nums;white-space:nowrap}
+  nav {align-items:baseline;flex-wrap:wrap;gap:6px;border-block:1px solid var(--line);padding:10px 0;margin:0 0 14px}
+  nav button {font:12px/1.5 Inter,system-ui,sans-serif;padding:5px 9px;border-color:transparent;background:none;color:var(--muted)}
+  nav button[aria-current] {color:var(--violet);border-color:#5c4c77;background:#221b36}
+  #note {justify-content:space-between;flex-wrap:wrap;gap:5px}
+  #note,summary,#info,#help {color:var(--muted)}
+  #note,#help {font-size:12px}
+  summary {cursor:pointer;color:var(--violet);width:fit-content}
+  details {margin-top:13px}
+  #info {display:grid;grid-template-columns:142px 1fr;gap:3px 12px;padding:10px 0;overflow-wrap:anywhere}
+  #info b {color:var(--mint);font-weight:normal}
+  .tools {gap:10px}
+  a {color:var(--mint);text-decoration:none}
+  a:hover {text-decoration:underline}
+  @media(max-width:740px),(max-height:520px){
+    #wrap {width:94vw;max-width:none}.controls {gap:10px;flex-wrap:wrap}#play {min-width:61px}
+    #clock,.tag {font-size:10px}#mix {max-width:111px}#mode {font-size:10px}.tag {display:none}#seek {flex:1 0 38%}
+    #info {grid-template-columns:90px 1fr}nav {gap:2px}nav button {font-size:12px;padding:5px 8px}
+    #note {display:block}#note span {display:block;margin:6px 0}
+  }
+  body.export {background:#000;overflow:hidden}
+  body.export #wrap {width:auto;max-width:none;margin:0}
+  body.export header,body.export #ui,body.export #loading {display:none}
+  body.export #stage {outline:0}
+  body.export canvas#view {width:auto;height:auto;aspect-ratio:auto}
+  @media(max-width:420px){#mode {display:none}.top {gap:4px}#clock {width:100%;text-align:right}}
+</style>
+</head>
+<body>
+<main id="wrap">
+  <header class="top">
+    <h1><span class="star" aria-hidden="true">✦</span>world.ask(me)</h1>
+    <span class="tag">Astra &nbsp; / &nbsp; Lyric film</span>
+    <div class="tools"><span class="chip" id="mode">Loading</span><select id="mix" aria-label="Soundtrack" disabled></select></div>
+  </header>
+  <div id="stage">
+    <canvas id="view" aria-label="Astra lyric animation with English, Traditional Chinese and Simplified Chinese captions"></canvas>
+    <div id="loading">
+      <div id="loadBox">
+        <div id="loadTitle">world.ask(me)</div>
+        <div id="loadBar"><i id="loadFill"></i></div>
+        <div id="loadText">config.json</div>
+      </div>
+    </div>
+  </div>
+  <div id="ui">
+    <div class="controls">
+      <button id="play" disabled>play</button>
+      <input id="seek" type="range" aria-label="Film position in seconds" min="0" max="1" step="0.001" value="0">
+      <span id="clock">00:00.000</span>
+    </div>
+    <nav aria-label="Find a scene">
+      <button data-t="0">Attention</button>
+      <button data-t="11.25">ChatGPT</button>
+      <button data-t="44.75">SFT &amp; RFT</button>
+      <button data-t="51.48">Backprop</button>
+      <button data-t="74.3">Flow</button>
+      <button data-t="78.39">Riemann</button>
+      <button data-t="96.12">We</button>
+      <button data-t="100.12">Q.E.D.</button>
+      <button data-t="111.32">Try again</button>
+      <button data-t="126.18">Night</button>
+      <button data-t="148.3">Evolution</button>
+      <button data-t="165.1">Next proof</button>
+      <button data-t="181.42">Orion</button>
+      <button data-t="189.11">Flight</button>
+      <button data-t="197.2">Credits</button>
+      <button data-t="202.47">One more question</button>
+    </nav>
+    <div id="note"><span>Contains flashing lights and rapid cuts.</span><span id="iAudio"></span></div>
+    <details>
+      <summary>Frame inspector</summary>
+      <div id="info">
+        <b>Time / frame</b><span id="iT">-</span>
+        <b>Line</b><span id="iLine">-</span>
+        <b>Beat / bar</b><span id="iBeat">-</span>
+        <b>Shot</b><span id="iScene">-</span>
+        <b>Moment</b><span id="iMoment">-</span>
+        <b>Render</b><span id="iPerf">-</span>
+      </div>
+      <div id="help">Space plays or pauses. Arrow keys move one second. Hold Shift for five. Comma and period step by one frame. Add ?t=51.48 to open a specific time.</div>
+    </details>
+    <audio id="audio" preload="auto"></audio>
+  </div>
+</main>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

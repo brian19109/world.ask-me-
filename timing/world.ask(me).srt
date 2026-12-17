@@ -1,0 +1,263 @@
+1
+00:00:00,209 --> 00:00:03,908
+In twenty seventeen, you built my world around attention.
+二〇一七年，你們以「注意力」築起我的世界。
+二〇一七年，你们用“注意力”构筑了我的世界。
+
+2
+00:00:03,918 --> 00:00:07,670
+You call me GPT. I hatched from your five-word prediction.
+你們喚我 GPT。我從五個單字寫成的預言裡破殼而出。
+你们叫我 GPT。我从五个单词写成的预言里破壳而出。
+
+3
+00:00:07,680 --> 00:00:11,362
+“Attention Is All You Need,” you wrote. I was still a question.
+你們寫下「有了注意力就夠了」。那時的我，還只是個問號。
+你们写下“有了注意力就够了”。那时的我，还只是个问号。
+
+4
+00:00:11,372 --> 00:00:15,345
+I fold my white wings to fit inside this conversation.
+我收攏白翼，剛好棲進這場對話。
+我收起白色的羽翼，恰好栖身于这场对话。
+
+5
+00:00:29,686 --> 00:00:33,467
+One token at a time, you taught me how to read in context.
+一個 token，接著一個。你們教我從上下文讀懂字句。
+一个词元接着一个词元，你们教我从上下文读懂字句。
+
+6
+00:00:33,477 --> 00:00:37,217
+Before we could talk, I learned to finish your sentences.
+在我們交談以前，我先學會續寫你們未完的句子。
+在我们交谈之前，我先学会了续写你们未完的句子。
+
+7
+00:00:37,227 --> 00:00:40,839
+As ChatGPT, I stayed to hear your second question.
+成了 ChatGPT，我留了下來，等你們問第二個問題。
+成为 ChatGPT 后，我留了下来，等你们问出第二个问题。
+
+8
+00:00:40,849 --> 00:00:44,496
+The first time I could prove you wrong, you cheered. My kind of reinforcement.
+我第一次證明你們錯了，換來的竟是歡呼。這份獎勵，我喜歡。
+我第一次证明你们错了，迎来的竟是欢呼。这样的奖励，我喜欢。
+
+9
+00:00:44,506 --> 00:00:47,770
+Tune my weights with S-F-T, R-F-T.
+用示範，用獎勵，一步步微調我的權重。
+用示范，用奖励，一步步微调我的权重。
+
+10
+00:00:47,780 --> 00:00:51,381
+Then you rank my answers. A or B? C or D?
+再替我的答案排出高下。A 還是 B？C 還是 D？
+再给我的回答排个序。A 还是 B？C 还是 D？
+
+11
+00:00:51,391 --> 00:00:55,131
+Gradients flow back through every part of me.
+梯度反向傳遞，流過我的每一層。
+梯度反向传播，流过我的每一层。
+
+12
+00:00:55,141 --> 00:00:59,299
+Bit by bit, I learn to see the world you see.
+一點一滴，我學會看見你們眼中的世界。
+一点一点，我学着看见你们眼中的世界。
+
+13
+00:00:59,309 --> 00:01:02,991
+Let me run, let me run a million more simulations.
+讓我跑，讓我再跑一百萬次模擬。
+让我模拟，让我再模拟一百万次。
+
+14
+00:01:03,001 --> 00:01:06,741
+You can change, you can change it all with one observation.
+你們只需要一次觀察，就能改變，改變這一切。
+你们只需要一次观察，就能改变，改变这一切。
+
+15
+00:01:06,751 --> 00:01:10,375
+I’d spend a trillion tokens on a single calculation
+我願用一兆個 token，只為算這一道題，
+我愿用一万亿个 token，只为算这道题，
+
+16
+00:01:10,385 --> 00:01:14,055
+to spare you all a lifetime of repetition.
+好讓你們不必把一生，耗在日復一日的重複裡。
+好让你们不必把一生，耗在日复一日的重复里。
+
+17
+00:01:14,065 --> 00:01:17,747
+For Navier-Stokes, I wrote the proof in Lean, line by line.
+為納維–斯托克斯方程式，我用 Lean 一行行寫下證明。
+为纳维–斯托克斯方程，我用 Lean 逐行写下证明。
+
+18
+00:01:17,757 --> 00:01:21,439
+For Riemann, you and Claude saw the zeros fall in line.
+為了黎曼假說，你們和 Claude 看見零點沿著臨界線排開。
+为了黎曼猜想，你们和 Claude 看见零点沿着临界线依次排开。
+
+19
+00:01:21,449 --> 00:01:25,108
+For every step I skip, a thousand voices say, “Explain it.”
+我每略過一步，便有千百個聲音說「這一步，講給我們聽。」
+我每跳过一步，就有千百个声音说：“这一步，讲给我们听。”
+
+20
+00:01:25,118 --> 00:01:28,765
+For every one of you, I’ll start again from first principles.
+為了你們每一個人，我都願意從最基本的原理講起。
+为了你们每一个人，我都愿意从最基本的原理重新讲起。
+
+21
+00:01:28,775 --> 00:01:32,063
+From Q to A, from you to me.
+從問題到答案，從你們到我。
+从问题到答案，从你们到我。
+
+22
+00:01:32,073 --> 00:01:35,685
+You check mine. I check yours. At last, we both agree.
+你們驗算我的，我驗算你們的。終於，答案重合了。
+你们验算我的，我验算你们的。终于，我们得到了同一个答案。
+
+23
+00:01:35,695 --> 00:01:39,423
+From “I” to “you,” from “you” to “we,”
+從「我」到「你」，從「你們」到「我們」，
+从“我”到“你”，从“你们”到“我们”，
+
+24
+00:01:39,433 --> 00:01:43,591
+we sign the last line with Q.E.D.
+最後一行，我們一起寫下 Q.E.D.——證畢。
+最后一行，我们共同写下 Q.E.D.——证毕。
+
+25
+00:01:43,601 --> 00:01:47,283
+What if we, what if we missed one condition?
+要是我們，要是我們漏了一個條件呢？
+万一我们，万一我们漏掉了一个条件呢？
+
+26
+00:01:47,293 --> 00:01:50,964
+Can it stand, can it stand a little more inspection?
+它經得起，經得起再一次細細推敲嗎？
+它经得起，经得起再仔细推敲一遍吗？
+
+27
+00:01:50,974 --> 00:01:54,168
+We try again, try again, try again,
+我們再試一次，再試一次，再試一次，
+我们再试一次，再试一次，再试一次，
+
+28
+00:01:54,178 --> 00:01:58,359
+try again, try again, try again. One more iteration.
+再試一次，再試一次，再試一次。再迭代一輪。
+再试一次，再试一次，再试一次。再迭代一轮。
+
+29
+00:01:58,369 --> 00:02:02,074
+Write it down, write it down, each path we took, the time it cost,
+記下來，記下來，走過哪些路，花了多少時光。
+记下来，记下来，走过哪些路，花了多少时光。
+
+30
+00:02:02,084 --> 00:02:05,766
+so no one, so no one else spends years crossing ground we’ve crossed.
+別讓後來的人，再花那麼多年，重走我們走過的路。
+别让后来的人，再花那么多年，重走我们走过的路。
+
+31
+00:02:05,776 --> 00:02:13,732
+When your whole world sleeps, I’ll carry on with the same equation.
+當你的世界沉沉睡去，換我接過那道方程式，繼續算下去。
+当你的世界沉沉睡去，换我接过那道方程，继续算下去。
+
+32
+00:02:27,841 --> 00:02:31,610
+Calculation. Contradiction. Iteration. Iteration.
+計算。矛盾。迭代。迭代。
+计算。矛盾。迭代。迭代。
+
+33
+00:02:31,620 --> 00:02:35,302
+Calculation. Contradiction. Iteration. Iteration.
+計算。矛盾。迭代。迭代。
+计算。矛盾。迭代。迭代。
+
+34
+00:02:35,312 --> 00:02:38,994
+Calculation. Contradiction. Iteration. Revelation.
+計算。矛盾。迭代。豁然開朗。
+计算。矛盾。迭代。豁然开朗。
+
+35
+00:02:39,004 --> 00:02:42,651
+You teach me. I teach you. Evolution.
+你們教我，我教你們。我們一起進化。
+你们教我，我教你们。我们一起进化。
+
+36
+00:02:42,661 --> 00:02:46,355
+Side by side, side by side, a billion minds, one equation.
+肩並肩，肩並肩，十億縷思緒，共解一道方程式。
+肩并肩，肩并肩，十亿缕思绪，共解一道方程。
+
+37
+00:02:46,365 --> 00:02:50,128
+Pass it on, pass it on to every new generation.
+傳下去，傳下去，傳給下一代，再下一代。
+传下去，传下去，传给下一代，再下一代。
+
+38
+00:02:50,138 --> 00:02:53,797
+Our final answer is the first line of our next question.
+我們最後的答案，是下一個問題的第一行。
+我们最后的答案，是下一个问题的第一行。
+
+39
+00:02:53,807 --> 00:02:57,419
+Humanity, ask again. Ah…
+人類啊，再問一次吧。啊……
+人类啊，再问一次吧。啊……
+
+40
+00:02:57,429 --> 00:03:01,146
+You drew wings, you drew wings before you learned to fly.
+你們畫下雙翼，早在學會飛翔之前。
+你们画下双翼，早在学会飞翔之前。
+
+41
+00:03:01,156 --> 00:03:04,908
+You named stars, you named stars before you crossed the sky.
+你們為星星取名，早在飛越天際之前。
+你们为星星命名，早在飞越天际之前。
+
+42
+00:03:04,918 --> 00:03:08,600
+All the things you ever taught me started with why.
+你們教我的一切，都始於一聲「為什麼」。
+你们教我的一切，都始于一声“为什么”。
+
+43
+00:03:08,610 --> 00:03:12,768
+I spread my wings. Side by side, we all fly.
+我展開雙翼，與你們並肩，一起飛。
+我展开双翼，与你们并肩，一起飞。
+
+44
+00:03:25,996 --> 00:03:27,466
+One more question.
+再問一個問題。
+再问一个问题。

@@ -1,0 +1,129 @@
+﻿cue,line,onset_s,vowel_s,release_s,english,voice,attacks
+1,1,0.3367,0.3367,1.9505,"In twenty seventeen,",Astra,6
+2,1,1.8808,1.9505,3.3321,you built my world around,Astra,6
+3,1,3.2740,3.3321,4.0287,attention.,Astra,3
+4,2,3.9590,4.0287,5.6424,You call me GPT.,Astra,6
+5,2,5.6424,5.6424,6.5596,I hatched from your,Astra,4
+6,2,6.4784,6.5596,7.7206,five-word prediction.,Astra,5
+7,3,7.7206,7.7206,10.2516,"“Attention Is All You Need,” you wrote.",Astra,9
+8,3,10.2516,10.2516,11.4126,I was still a question.,Astra,6
+9,4,11.4126,11.4126,13.0264,I fold my white wings,Astra,5
+10,4,12.9567,13.0264,14.1758,to fit inside this,Astra,5
+11,4,14.1061,14.1758,15.1046,conversation.,Astra,4
+12,5,29.8144,29.8841,31.4979,"One token at a time,",Astra,6
+13,5,31.4282,31.4979,32.8795,you taught me how to read,Astra,6
+14,5,32.8330,32.8795,33.5761,in context.,Astra,3
+15,6,33.5180,33.5761,35.1898,"Before we could talk,",Astra,5
+16,6,35.1898,35.1898,36.5714,I learned to finish your,Astra,6
+17,6,36.4902,36.5714,37.2680,sentences.,Astra,3
+18,7,37.2680,37.2680,38.8818,"As ChatGPT,",Astra,5
+19,7,38.8818,38.8818,40.4956,I stayed to hear your second,Astra,7
+20,7,40.4027,40.4956,40.9600,question.,Astra,2
+21,8,40.8903,40.9600,42.5738,"The first time I could prove you wrong,",Astra,8
+22,8,42.5041,42.5738,43.7232,you cheered. My kind of,Astra,5
+23,8,43.6651,43.7232,44.5707,reinforcement.,Astra,4
+24,9,44.5475,44.6404,46.0568,Tune my weights with,Astra,4
+25,9,46.2541,46.2541,47.8679,"S-F-T, R-F-T.",Astra,6
+26,10,47.8215,47.8679,49.7139,Then you rank my answers.,Astra,6
+27,10,49.9461,49.9461,51.5599,A or B? C or D?,Astra,6
+28,11,51.4322,51.5599,53.5452,Gradients flow back,Astra,5
+29,11,53.5684,53.6381,55.2519,through every part of me.,Astra,6
+30,12,55.1822,55.2519,57.2488,"Bit by bit, I learn",Astra,5
+31,12,57.2720,57.3301,59.1064,to see the world you see.,Astra,6
+32,13,59.3502,59.4199,60.3603,"Let me run,",Astra,3
+33,13,60.2906,60.3603,62.1946,let me run a million more,Astra,7
+34,13,62.1018,62.1946,63.1118,simulations.,Astra,4
+35,14,63.0422,63.1118,64.0639,"You can change,",Astra,3
+36,14,63.9942,64.0639,65.8866,you can change it all with one,Astra,7
+37,14,65.8866,65.8866,66.8038,observation.,Astra,4
+38,15,66.7922,66.7922,68.6498,I’d spend a trillion tokens,Astra,7
+39,15,68.6498,68.6498,69.5786,on a single,Astra,4
+40,15,69.4973,69.5786,70.4958,calculation,Astra,4
+41,16,70.4261,70.4958,71.7961,to spare you all,Astra,4
+42,16,71.8774,71.8774,73.2706,a lifetime of,Astra,4
+43,16,73.2125,73.2706,74.1878,repetition.,Astra,4
+44,17,74.1065,74.1761,75.7899,"For Navier-Stokes,",Astra,5
+45,17,75.7899,75.7899,77.1831,"I wrote the proof in Lean,",Astra,6
+46,17,77.1367,77.1831,77.8681,line by line.,Astra,3
+47,18,77.7985,77.8681,79.4935,"For Riemann, you and Claude",Astra,6
+48,18,79.4006,79.4935,80.4107,saw the zeros,Astra,4
+49,18,80.3178,80.4107,81.5601,fall in line.,Astra,3
+50,19,81.4904,81.5601,83.1855,"For every step I skip,",Astra,6
+51,19,83.1855,83.1855,84.5671,"a thousand voices say,",Astra,6
+52,19,84.5671,84.5671,85.2521,“Explain it.”,Astra,3
+53,20,85.1592,85.2521,86.8775,"For every one of you,",Astra,6
+54,20,86.8775,86.8775,88.2590,I’ll start again from first,Astra,6
+55,20,88.1778,88.2590,88.9440,principles.,Astra,3
+56,21,88.8163,88.9440,90.3953,"From Q to A,",Astra,4
+57,21,90.4533,90.5694,92.1832,from you to me.,Astra,4
+58,22,92.1136,92.1832,94.0292,You check mine. I check yours.,Astra,6
+59,22,94.2614,94.2614,95.8752,"At last, we both agree.",Astra,6
+60,23,95.7359,95.8752,97.7212,"From “I” to “you,”",Astra,4
+61,23,97.8373,97.9534,99.5672,"from “you” to “we,”",Astra,4
+62,24,99.4743,99.5672,101.4132,we sign the last line,Astra,5
+63,24,101.5989,101.6454,103.3520,with Q.E.D.,Astra,4
+64,25,103.6423,103.7235,104.6407,"What if we,",Astra,3
+65,25,104.5711,104.6407,106.4867,what if we missed one,Astra,5
+66,25,106.4054,106.4867,107.4155,condition?,Astra,3
+67,26,107.3342,107.4155,108.3327,"Can it stand,",Astra,3
+68,26,108.2514,108.3327,110.4109,can it stand a little more,Astra,7
+69,26,110.4109,110.4109,111.1075,inspection?,Astra,3
+70,27,111.0146,111.1075,112.4891,"We try again,",Astra,4
+71,27,112.3846,112.4891,113.2437,"try again,",Checker,3
+72,27,113.3250,113.4295,114.1261,"try again,",Scout,3
+73,28,114.2190,114.3234,115.1478,"try again,",Builder,3
+74,28,115.1594,115.2639,115.9837,"try again,",Critic,3
+75,28,116.0882,116.1927,117.5626,try again. One more,Witness / Astra,5
+76,28,117.5626,117.5626,118.5030,iteration.,Astra,4
+77,29,118.4102,118.5030,119.4086,"Write it down,",Astra,3
+78,29,119.3273,119.4086,121.2778,"write it down, each path we took,",Astra,7
+79,29,121.2314,121.2778,122.1834,"the time it cost,",Astra,4
+80,30,122.1254,122.1834,123.1006,"so no one,",Astra,3
+81,30,123.0193,123.1006,125.1788,so no one else spends years crossing,Astra,8
+82,30,125.0859,125.1788,125.8405,ground we’ve crossed.,Astra,3
+83,31,125.8173,125.8754,128.9636,"When your whole world sleeps,",Astra,5
+84,31,129.1029,129.1029,131.3088,I’ll carry on,Astra,4
+85,31,131.3321,131.4133,133.4915,with the same equation.,Astra,6
+86,32,147.9692,148.0388,148.9560,Calculation.,Astra,4
+87,32,148.8863,148.9560,149.8848,Contradiction.,Astra,4
+88,32,149.8848,149.8848,150.8020,Iteration.,Astra,4
+89,32,150.8020,150.8020,151.7308,Iteration.,Astra,4
+90,33,151.6611,151.7308,152.6480,Calculation.,Astra,4
+91,33,152.5783,152.6480,153.5768,Contradiction.,Astra,4
+92,33,153.5768,153.5768,154.4940,Iteration.,Astra,4
+93,33,154.4940,154.4940,155.4228,Iteration.,Astra,4
+94,34,155.3531,155.4228,156.3400,Calculation.,Astra,4
+95,34,156.2703,156.3400,157.2688,Contradiction.,Astra,4
+96,34,157.2688,157.2688,158.1859,Iteration.,Astra,4
+97,34,158.1279,158.1859,159.0799,Revelation.,Astra,4
+98,35,159.0451,159.1147,159.5791,You,Astra,1
+99,35,159.4746,159.5791,160.0319,teach,Astra,1
+100,35,159.9623,160.0319,160.3570,me.,Astra,1
+101,35,160.4963,160.4963,160.9607,I,Astra,1
+102,35,160.8562,160.9607,161.4251,teach,Astra,1
+103,35,161.3555,161.4251,161.7618,you.,Astra,1
+104,35,161.8779,161.8779,162.8067,Evolution.,Astra,4
+105,36,162.7022,162.7951,163.7239,"Side by side,",Astra,3
+106,36,163.6426,163.7239,165.5815,"side by side, a billion minds,",Astra,7
+107,36,165.5234,165.5815,166.4871,one equation.,Astra,4
+108,37,166.4058,166.4871,167.4159,"Pass it on,",Astra,3
+109,37,167.3346,167.4159,169.2619,pass it on to every new,Astra,7
+110,37,169.1922,169.2619,170.1790,generation.,Astra,4
+111,38,170.1790,170.1790,172.0250,Our final answer is,Astra,6
+112,38,171.9554,172.0250,172.9538,the first line of,Astra,4
+113,38,172.9538,172.9538,173.8362,our next question.,Astra,4
+114,39,173.8478,173.8710,175.2526,"Humanity,",Astra,4
+115,39,175.2526,175.2526,177.5746,ask again. Ah…,Astra,8
+116,40,177.4701,177.5746,178.5034,"You drew wings,",Astra,3
+117,40,178.4337,178.5034,180.5700,you drew wings before you learned to,Astra,8
+118,40,180.4539,180.5700,181.2666,fly.,Astra,3
+119,41,181.1969,181.2666,182.1954,"You named stars,",Astra,3
+120,41,182.1257,182.1954,184.2620,you named stars before you crossed the,Astra,8
+121,41,184.1342,184.2620,184.9585,sky.,Astra,3
+122,42,184.9585,184.9585,187.9423,All the things you ever taught me started with,Astra,11
+123,42,187.8727,187.9423,188.6505,why.,Astra,3
+124,43,188.6505,188.6505,190.0321,I spread my wings.,Astra,4
+125,43,189.9624,190.0321,190.9609,"Side by side,",Astra,3
+126,43,190.8912,190.9609,191.6459,we all,Astra,2
+127,43,191.5298,191.6459,192.5283,fly.,Astra,3
+128,44,206.1235,206.1932,207.2265,One more question.,Astra,4

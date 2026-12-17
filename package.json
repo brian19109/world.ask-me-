@@ -1,0 +1,36 @@
+{
+  "name": "world-ask-me",
+  "version": "1.0.0",
+  "description": "world.ask(me) — an unofficial trilingual lyric film with a deterministic Canvas and WebGL renderer",
+  "private": true,
+  "license": "SEE LICENSE IN CREDITS.md",
+  "type": "module",
+  "scripts": {
+    "preview": "node export/server.mjs",
+    "check": "node astra/build.mjs --check && node astra/mv/validate.mjs && node tools/check-release.mjs",
+    "test": "npm run check && npm run smoke",
+    "smoke": "node astra/mv/smoke.mjs",
+    "lyrics": "node astra/build.mjs",
+    "sample": "node export/export.mjs --width 1280 --height 720 --fps 30 --start 45 --end 56 --out out/training.mp4",
+    "poster": "node export/export.mjs --sheet out/cover.png --width 3840 --height 2160 --cols 1 --times 22.68",
+    "portrait": "node astra/mv/portrait.mjs out/portrait",
+    "wings": "node export/export.mjs --lab wings --sheet out/wings.png --width 3840 --height 2160 --cols 1 --times 192.18",
+    "export:4k": "node export/export.mjs --width 3840 --height 2160 --fps 60 --out out/world-ask-me-4K60.mp4"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/jetbrains-mono": "^5.3.0",
+    "@fontsource/noto-sans-sc": "5.3.2",
+    "@fontsource/noto-sans-tc": "^5.3.0",
+    "@fontsource/source-serif-4": "^5.3.0",
+    "ffmpeg-static": "^5.3.0",
+    "playwright-core": "^1.63.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brian19109/world.ask-me-.git"
+  }
+}
